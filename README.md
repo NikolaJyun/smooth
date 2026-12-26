@@ -1,3 +1,8 @@
+> **非官方繁體中文（台灣）版。** 這是 [fursonek/smooth](https://github.com/fursonek/smooth) 的 fork，加入了繁體中文介面，並改從這個 fork 檢查更新。
+> 原作者並未參與或背書此版本；繁體中文相關問題請回報到這裡，不要回報給原專案。
+>
+> *Unofficial Traditional Chinese build of [fursonek/smooth](https://github.com/fursonek/smooth). It looks for updates in this fork.*
+
 <p align="center"><img src="docs/images/banner.webp" width="100%" alt="The bar over three wallpapers: its glass takes their colours while the pill shows music, a message and the volume"></p>
 <h1 align="center">Smooth</h1>
 <p align="center">A shell for Windows 11: a floating bar of glass islands, and one pill that grows into whatever you need.</p>
@@ -100,7 +105,7 @@ Replacing a part of the system is only acceptable if it can never leave you with
 
 ## Getting it
 
-Download `smooth.exe` from the [latest release](https://github.com/fursonek/smooth/releases/latest). It is one file:
+Download `smooth.exe` from the [latest release](https://github.com/NikolaJyun/smooth/releases/latest). It is one file:
 
 ```
 smooth.exe --try        beside the Windows taskbar, no keys taken
@@ -144,7 +149,7 @@ else talks to the network only once you switch it on:
 
 | | |
 |---|---|
-| New versions | nothing about you or your computer, to [GitHub](https://github.com/fursonek/smooth/releases) |
+| New versions | nothing about you or your computer, to [GitHub](https://github.com/NikolaJyun/smooth/releases) |
 | Weather | what you type to find your town, then its coordinates, to [Open-Meteo](https://open-meteo.com) |
 | GitHub activity | your public contributions page, once you enter a user name |
 | Calendars | the `.ics` addresses you add |
